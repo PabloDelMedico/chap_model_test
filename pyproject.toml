@@ -1,0 +1,9 @@
+[project]
+name = "pablo-test"
+version = "0.1.0"
+description = "Pablo Test model for CHAP"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+]
